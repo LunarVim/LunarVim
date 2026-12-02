@@ -168,6 +168,7 @@ local get_format_on_save_opts = function()
   return {
     pattern = lvim.format_on_save.pattern or defaults.pattern,
     timeout = lvim.format_on_save.timeout or defaults.timeout,
+    filter = lvim.format_on_save.filter or defaults.filter,
   }
 end
 
